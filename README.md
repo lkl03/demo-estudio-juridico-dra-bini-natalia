@@ -1,2 +1,7 @@
-# demo-estudio-juridico-dra-bini-natalia
-Demo web para Estudio Juridico Dra. Bini Natalia — diseñada por eterlab.
+# Estudio Juridico Dra. Bini Natalia
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
